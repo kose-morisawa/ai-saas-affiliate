@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-30",
+  "fetched_at": "2026-11-30T06:14:48.571Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "points": 754,
+      "num_comments": 336
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "points": 623,
+      "num_comments": 303
+    },
+    {
+      "title": "Google account banned due to Gemini usage?",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "points": 569,
+      "num_comments": 366
+    },
+    {
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "points": 443,
+      "num_comments": 433
+    },
+    {
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "points": 432,
+      "num_comments": 203
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "points": 367,
+      "num_comments": 129
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "points": 365,
+      "num_comments": 315
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "points": 362,
+      "num_comments": 87
+    },
+    {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "points": 326,
+      "num_comments": 87
+    },
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "points": 287,
+      "num_comments": 187
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "points": 280,
+      "num_comments": 118
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "points": 261,
+      "num_comments": 112
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "points": 238,
+      "num_comments": 59
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "points": 225,
+      "num_comments": 110
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "points": 220,
+      "num_comments": 81
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "points": 214,
+      "num_comments": 70
+    },
+    {
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "points": 207,
+      "num_comments": 92
+    },
+    {
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "points": 189,
+      "num_comments": 84
+    },
+    {
+      "title": "I Fucking Hate Snaps",
+      "url": "https://ifuckinghatesnaps.com/",
+      "points": 176,
+      "num_comments": 144
+    },
+    {
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "points": 171,
+      "num_comments": 178
+    }
+  ],
+  "product_hunt": []
+}
