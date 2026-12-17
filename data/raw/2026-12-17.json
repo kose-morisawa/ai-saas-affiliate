@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T04:41:48.110Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "points": 2637,
+      "num_comments": 641
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "points": 843,
+      "num_comments": 250
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "points": 667,
+      "num_comments": 310
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "points": 632,
+      "num_comments": 498
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "points": 575,
+      "num_comments": 226
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "points": 561,
+      "num_comments": 341
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "points": 464,
+      "num_comments": 120
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "points": 457,
+      "num_comments": 347
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "points": 452,
+      "num_comments": 208
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "points": 451,
+      "num_comments": 86
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "points": 418,
+      "num_comments": 190
+    },
+    {
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "points": 411,
+      "num_comments": 85
+    },
+    {
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "points": 409,
+      "num_comments": 408
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "points": 384,
+      "num_comments": 107
+    },
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "points": 330,
+      "num_comments": 222
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "points": 307,
+      "num_comments": 79
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "points": 287,
+      "num_comments": 126
+    },
+    {
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+      "points": 268,
+      "num_comments": 66
+    }
+  ],
+  "product_hunt": []
+}
