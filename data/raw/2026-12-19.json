@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T03:54:08.346Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "points": 1180,
+      "num_comments": 315
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "points": 945,
+      "num_comments": 288
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "points": 826,
+      "num_comments": 284
+    },
+    {
+      "title": "Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "points": 805,
+      "num_comments": 476
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "points": 672,
+      "num_comments": 178
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "points": 636,
+      "num_comments": 523
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "points": 603,
+      "num_comments": 368
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "points": 505,
+      "num_comments": 179
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "points": 460,
+      "num_comments": 360
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "points": 414,
+      "num_comments": 187
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "points": 397,
+      "num_comments": 74
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "points": 376,
+      "num_comments": 118
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "points": 341,
+      "num_comments": 82
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "points": 310,
+      "num_comments": 79
+    },
+    {
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "points": 292,
+      "num_comments": 90
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "points": 277,
+      "num_comments": 122
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "points": 276,
+      "num_comments": 255
+    },
+    {
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "points": 267,
+      "num_comments": 116
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "points": 260,
+      "num_comments": 169
+    }
+  ],
+  "product_hunt": []
+}
