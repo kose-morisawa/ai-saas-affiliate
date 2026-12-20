@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T03:42:04.128Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "points": 2130,
+      "num_comments": 747
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "points": 1743,
+      "num_comments": 415
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "points": 524,
+      "num_comments": 244
+    },
+    {
+      "title": "The wastefulness of tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "points": 418,
+      "num_comments": 278
+    },
+    {
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "points": 364,
+      "num_comments": 184
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "points": 323,
+      "num_comments": 206
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "points": 318,
+      "num_comments": 95
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "points": 296,
+      "num_comments": 272
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "points": 254,
+      "num_comments": 38
+    },
+    {
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "points": 236,
+      "num_comments": 57
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "points": 225,
+      "num_comments": 119
+    },
+    {
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "points": 212,
+      "num_comments": 110
+    },
+    {
+      "title": "It's Time to Declaude",
+      "url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "points": 174,
+      "num_comments": 6
+    },
+    {
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "points": 149,
+      "num_comments": 22
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "points": 144,
+      "num_comments": 19
+    },
+    {
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "points": 140,
+      "num_comments": 31
+    },
+    {
+      "title": "Fuck Dario Amodei",
+      "url": "https://fuckdarioamodei.com",
+      "points": 139,
+      "num_comments": 53
+    }
+  ],
+  "product_hunt": []
+}
