@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T03:59:35.482Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "points": 1447,
+      "num_comments": 611
+    },
+    {
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "points": 693,
+      "num_comments": 672
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "points": 692,
+      "num_comments": 352
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "points": 557,
+      "num_comments": 170
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "points": 552,
+      "num_comments": 140
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "points": 501,
+      "num_comments": 252
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "points": 344,
+      "num_comments": 186
+    },
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "points": 270,
+      "num_comments": 56
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "points": 264,
+      "num_comments": 145
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "points": 255,
+      "num_comments": 69
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "points": 236,
+      "num_comments": 78
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "points": 232,
+      "num_comments": 43
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "points": 175,
+      "num_comments": 34
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "points": 172,
+      "num_comments": 19
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "points": 159,
+      "num_comments": 140
+    },
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "points": 147,
+      "num_comments": 84
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "points": 143,
+      "num_comments": 14
+    }
+  ],
+  "product_hunt": []
+}
