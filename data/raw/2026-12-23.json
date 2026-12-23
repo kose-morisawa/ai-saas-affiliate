@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T04:50:04.202Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "points": 1697,
+      "num_comments": 514
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "points": 1388,
+      "num_comments": 273
+    },
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "points": 1234,
+      "num_comments": 659
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "points": 799,
+      "num_comments": 661
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "points": 638,
+      "num_comments": 270
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "points": 517,
+      "num_comments": 169
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "points": 484,
+      "num_comments": 255
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "points": 420,
+      "num_comments": 203
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "points": 405,
+      "num_comments": 182
+    },
+    {
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "points": 391,
+      "num_comments": 198
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "points": 370,
+      "num_comments": 92
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "points": 321,
+      "num_comments": 136
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "points": 280,
+      "num_comments": 71
+    }
+  ],
+  "product_hunt": []
+}
