@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T05:57:28.983Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "points": 1946,
+      "num_comments": 566
+    },
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "points": 1492,
+      "num_comments": 332
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "points": 966,
+      "num_comments": 2098
+    },
+    {
+      "title": "U.S. has launched military strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "points": 893,
+      "num_comments": 36
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "points": 843,
+      "num_comments": 297
+    },
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "points": 747,
+      "num_comments": 131
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "points": 715,
+      "num_comments": 344
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "points": 548,
+      "num_comments": 150
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "points": 519,
+      "num_comments": 134
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "points": 474,
+      "num_comments": 93
+    },
+    {
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "points": 462,
+      "num_comments": 437
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "points": 432,
+      "num_comments": 228
+    },
+    {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "points": 405,
+      "num_comments": 124
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "points": 387,
+      "num_comments": 176
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "points": 384,
+      "num_comments": 118
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "points": 307,
+      "num_comments": 87
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "points": 290,
+      "num_comments": 204
+    },
+    {
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "points": 288,
+      "num_comments": 368
+    },
+    {
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "points": 277,
+      "num_comments": 114
+    }
+  ],
+  "product_hunt": []
+}
