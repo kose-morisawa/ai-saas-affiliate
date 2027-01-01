@@ -1,0 +1,104 @@
+{
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T05:25:32.694Z",
+  "github_trending": [],
+  "hackernews": [
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "points": 1365,
+      "num_comments": 478
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 1348,
+      "num_comments": 2
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "points": 839,
+      "num_comments": 607
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 777,
+      "num_comments": 596
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 710,
+      "num_comments": 177
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "points": 505,
+      "num_comments": 514
+    },
+    {
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "points": 450,
+      "num_comments": 228
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "points": 445,
+      "num_comments": 162
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "points": 421,
+      "num_comments": 282
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "points": 375,
+      "num_comments": 150
+    },
+    {
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "points": 331,
+      "num_comments": 59
+    },
+    {
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "points": 314,
+      "num_comments": 176
+    },
+    {
+      "title": "What do people do all day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "points": 296,
+      "num_comments": 256
+    },
+    {
+      "title": "Chromium is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "points": 288,
+      "num_comments": 87
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "points": 258,
+      "num_comments": 152
+    },
+    {
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "points": 256,
+      "num_comments": 264
+    }
+  ],
+  "product_hunt": []
+}
